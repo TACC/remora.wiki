@@ -8,3 +8,8 @@ Remora is a tool to monitor runtime resource utilization:
 * NUMA memory
 * Network topology
 
+[How to use REMORA](https://github.com/TACC/remora/wiki/How-to-use)
+
+[Installing REMORA](https://github.com/TACC/remora/wiki/Installation)
+
+
