@@ -7,15 +7,15 @@ To use the tool, modify your batch script and include 'remora' before your scrip
 ### Parallel execution
 
 ...
-#SBATCH -n 16
-#SBATCH -A my_project
+\#SBATCH -n 16
+\#SBATCH -A my_project
 remora ibrun my_parallel_program [arguments]
 
 ### Sequential execution (may be threaded)
 
 ...
-#SBATCH -n 1
-#SBATCH -A my_project
+\#SBATCH -n 1
+\#SBATCH -A my_project
 remora ./my_program [arguments]
 
 Remora will create a folder with a number of files that contain the values for the resources indicated above.
