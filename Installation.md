@@ -1,7 +1,9 @@
 # Installation
 
-If you intend to install remora outside TACC, please keep in mind that we are still working on its portability. Remora depends on a modified version of xltop that writes output directly to a file in order to collect IO data.
+REMORA has been designed to be highly portable. Most of the functionality is implemented in bash.
 
-Use the provided install.sh script to install REMORA. Modify the variables XLTOP_PORT, REMORA_DIR and PHI_BUILD at the top of the script so that they point to the port xltop should be listening in, to the installation directory, and select if a Xeon Phi build is necessary (1) or not (0).
+use the provided instal.sh script to instal REMORA. Modify the variables REMORA_INSTALL_PREFIX and PHI_BUILD at the top of the script so that they point to the installation directory, and select if a Xeon Phi build is necessary (1) or not (0).
 
-The installation script will create build and log files that you can check in case anything fails during hte installation process.
+The installation script will create build and log files that you can check in case anything fails during the installation process.
+
+After the installation, you should set your environment (follow the instructions provided by install.sh). Also, set REMORA_MODE and REMORA_PERIOD variables to the desired values. See the documentation for more information about these two variables.
