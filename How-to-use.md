@@ -4,12 +4,16 @@ To use the tool, modify your batch script and include 'remora' before your scrip
 
 ## Use examples
 
+REMORA supports different schedulers and even local execution on a laptop.
+
 ### Parallel execution
 
     ...    
     \#SBATCH -n 16    
     \#SBATCH -A my_project    
     remora ibrun my_parallel_program [arguments]    
+
+While this example shows ibrun (used at TACC), any other MPI launch command (mpirun, mpiexec, etc) is also permitted.
 
 ### Sequential execution (may be threaded)
 
@@ -20,13 +24,13 @@ To use the tool, modify your batch script and include 'remora' before your scrip
 
 ### Advanced execution
 
-While Remora does not currently accept the option of monitoring a running process, there's an alternative to achieve that goal. The user will need different terminal windows open. In one window, the user will start the process of interest. On another terminal, the user can start Remora with the sleep command so that Remora is running for all the duration of the  process of interest (i.e. $ remora sleep 3600). Once the target process finishes, the user can kill the sleep process that Remora is waiting for. Right when the sleep process is killed, Remora will finalize and generate the output.
+While REMORA does not currently accept the option of monitoring a running process, there's an alternative to achieve that goal. The user will need different terminal windows open. In one window, the user will start the process of interest. On another terminal, the user can start REMORA with the sleep command so that REMORA is running for all the duration of the  process of interest (i.e. $ remora sleep 3600). Once the target process finishes, the user can kill the sleep process that REMORA is waiting for. Right when the sleep process is killed, REMORA will finalize and generate the output.
 
 ## Output
 
-Remora will create a folder with a number of files that contain the values for the resources indicated above.
+REMORA will create a folder with a number of files that contain the values for the resources indicated above.
 
-Remora also automatically generates a set of HTML files that contain the graphical display of the most relevant results. There is a summary HTML file in the main subfolder with the results that links to all the other results.
+REMORA also automatically generates a set of HTML files that contain the graphical display of the most relevant results. There is a summary HTML file in the main subfolder with the results that links to all the other results.
 
 The following environment variables control the behavior of the tool:
 
