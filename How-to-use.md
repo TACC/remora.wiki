@@ -30,11 +30,12 @@ Sometimes users run complex workflows with different applications running simult
 
     #!/bin/bash
     #Content of my_script.sh
-    ./command1
-    ./command2
-    ./command3
-    ./command4
+    ./command1 &
+    ./command2 &
+    ./command3 &
+    ./command4 &
     ...
+    wait
 
 This would be the submission script:
 
